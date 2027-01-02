@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-12-02T15:31:01.434Z",
+    "last_updated": "2027-01-02T00:30:15.503Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of speech and natural language processing resources",
@@ -10,10 +10,10 @@
       "language": null,
       "license": null,
       "last_commit": "2019-04-02T12:35:13Z",
-      "open_issues": 18,
+      "open_issues": 19,
       "owner": "edobashira",
       "repo": "speech-language-processing",
-      "stars": 2226,
+      "stars": 2224,
       "topics": []
     },
     "original_repository_sha": "d1d815f2231302430c741c7429f70e7d9428ebbf",
